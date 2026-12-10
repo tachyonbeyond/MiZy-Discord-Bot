@@ -23,7 +23,7 @@
     "discord-giveaways": "^6.0.1",
     "discord.js": "^14.28.1",
     "distube": "^5.2.3",
-    "dotenv": "^16.4.7",
+    "dotenv": "^18.0.10",
     "figlet": "^1.13.0",
     "isgd-api": "^1.1.1",
     "moment": "^2.31.0",
