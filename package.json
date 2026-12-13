@@ -29,7 +29,7 @@
     "moment-duration-format": "^2.3.2",
     "mongoose": "^9.13.2",
     "ms": "^2.1.3",
-    "opusscript": "^0.0.8",
+    "opusscript": "^0.1.1",
     "popcat-wrapper": "^1.6.0",
     "sharp": "^0.35.6",
     "string-progressbar": "^1.0.4"
